@@ -1,0 +1,39 @@
+{
+  "anthropic_api_key": "YOUR_ANTHROPIC_API_KEY_HERE",
+  "claude_model": "claude-opus-4-5-20251101",
+
+  "channel_name": "AlphaQuant",
+  "channel_handle": "@AlphaQuantAI",
+  "channel_niche": "AI, Finance, and Business strategy",
+  "post_time": "9:00 AM",
+  "upload_privacy": "private",
+  "auto_upload": false,
+
+  "rss_feeds": [
+    "https://techcrunch.com/feed/",
+    "https://hnrss.org/best",
+    "https://www.therundownai.com/feed",
+    "https://www.coindesk.com/arc/outboundfeeds/rss/",
+    "https://feeds.feedburner.com/entrepreneur/latest",
+    "https://www.producthunt.com/feed"
+  ],
+
+  "fallback_keywords": [
+    "AI breakthrough today",
+    "crypto market news",
+    "startup funding news"
+  ],
+
+  "brand_colors": {
+    "background": "#0D1B2A",
+    "accent": "#00D4AA",
+    "highlight": "#FFC800",
+    "text": "#FFFFFF",
+    "subtle": "#64829F"
+  },
+
+  "slide_count": 10,
+  "video_resolution": "1920x1080",
+  "launch_hour": 7,
+  "launch_minute": 30
+}

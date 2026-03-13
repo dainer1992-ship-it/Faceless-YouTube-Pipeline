@@ -1,0 +1,6 @@
+.env
+youtube_client_secrets.json
+youtube_token.json
+__pycache__/
+*.pyc
+.DS_Store
